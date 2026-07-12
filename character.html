@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Персонажи</title>
+
+<style>
+.characters{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.characters img{
+    width:220px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.characters img:hover{
+    transform:scale(1.05);
+}
+
+.lightbox{
+    display:none;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:20px;
+}
+
+body{
+    margin:0;
+    background:linear-gradient(to bottom,#081b4b,#0f2f75,#1a6be5);
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+h1{
+    margin-top:40px;
+}
+
+.characters{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    margin:40px;
+}
+
+.card{
+    width:280px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+}
+
+.card h2{
+    margin:15px 0 5px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.back-button{
+    display:inline-block;
+    margin:40px;
+    padding:15px 30px;
+    background:#18e8e5;
+    color:white;
+    text-decoration:none;
+    border-radius:15px;
+    font-size:20px;
+}
+
+.back-button:hover{
+    background:#42a5f5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🐺 Персонажи Вселенной Домино</h1>
+
+<div class="characters">
+
+<div class="card">
+<img src="referens/refDomino.jpeg"
+onclick="openImg(this.src)">
+<h2>Домино</h2>
+<p>Главный герой вселенной. Детектив.</p>
+</div>
+
+<div class="card">
+<img src="referens/refEleonora.jpeg"
+onclick="openImg(this.src)">
+<h2>Элеонора</h2>
+
+</div>
+
+<div class="card">
+<img src="referens/refAli.jpeg"
+onclick="openImg(this.src)">
+<h2>Али</h2>
+
+</div>
+
+<div class="card">
+<img src="referens/refAngelina.jpeg"
+onclick="openImg(this.src)">
+<h2>Анджелина</h2>
+
+</div>
+
+<div class="card">
+<img src="referens/refDogi.jpeg"
+onclick="openImg(this.src)">
+<h2>Доги</h2>
+<p>Лучший друг Домино.</p>
+</div>
+
+<div class="card">
+<img src="referens/refHolden.jpeg"
+onclick="openImg(this.src)">
+<h2>Холден</h2>
+<p> сын Домино.</p>
+</div>
+
+<div class="card">
+<img src="referens/refMira.jpeg"
+onclick="openImg(this.src)">
+<h2>Мира</h2>
+<p>Добрая и смелая волчица.</p>
+</div>
+
+<div class="card">
+<img src="referens/refRoxxanie.jpeg"
+onclick="openImg(this.src)">
+<h2>Роксанна</h2> 
+<p>фурсона.</p>
+</div>
+
+</div>
+
+<a href="index.html" class="back-button">🏠 Вернуться в главное меню</a>
+<div id="lightbox" class="lightbox" onclick="closeImg()">
+    <img id="bigImg">
+</div>
+
+<script>
+function openImg(src){
+    document.getElementById("lightbox").style.display="flex";
+    document.getElementById("bigImg").src=src;
+}
+
+function closeImg(){
+    document.getElementById("lightbox").style.display="none";
+}
+</script>
+</body>
+</html>

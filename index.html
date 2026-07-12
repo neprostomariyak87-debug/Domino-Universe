@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Вселенная Домино</title>
+
+<style>
+    .back-button{
+    background:#1e88e5;
+    color:white;
+    padding:15px 25px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:20px;
+    transition:0.3s;
+}
+.notice{
+    width:80%;
+    max-width:800px;
+    margin:30px auto;
+    padding:20px;
+
+    background:rgba(0,0,0,0.5);
+    border:2px solid #66ccff;
+    border-radius:15px;
+
+    color:white;
+    font-size:22px;
+    text-align:center;
+
+    box-shadow:0 0 20px #66ccff;
+}
+.back-button:hover{
+    background:#42a5f5;
+    box-shadow:0 0 20px #66ccff;
+}
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+
+    background-image:url("images/space.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    background-repeat:no-repeat;
+
+    color:white;
+} 
+
+#map{
+    margin-top:80px;
+}
+
+.world-map{
+    width:90%;
+    max-width:1200px;
+    border-radius:20px;
+    box-shadow:0 0 30px #66ccff;
+}
+header{
+    background:#1e88e5;
+    color:white;
+    text-shadow: 0 0 10px #66ccff;
+letter-spacing: 2px;
+    padding:25px;
+}
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    .moon{
+    width:90px;
+    height:90px;
+    background:#fff8c4;
+    border-radius:50%;
+    margin:20px auto;
+    box-shadow:0 0 40px #fff7a8;
+}
+
+.stars{
+    color:white;
+    font-size:24px;
+    letter-spacing:10px;
+    text-shadow:0 0 10px white;
+    margin-bottom:15px;
+}
+    text-decoration:none;
+    margin:0 12px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#7fd3ff;
+}
+.card{
+    background:white;
+    width:300px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+}
+
+button{
+    
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    #lore{
+    max-width:900px;
+    margin:50px auto;
+    padding:20px;
+    background:rgba(0,0,0,0.45);
+    border-radius:20px;
+    text-align:left;
+}
+
+#lore h2,
+#lore h3,
+#lore h4{
+    color:#8fdcff;
+}
+
+#lore p,
+#lore li{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.money{
+    width:220px;
+    display:block;
+    margin:15px auto 30px;
+    border-radius:15px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="moon"></div>
+<div class="stars">
+    ✦ ✦ ✧ ✦ ✦ ✧ ✦ ✦ ✧ ✦
+</div>
+<h1>🌌 Вселенная Домино 🌌</h1>
+
+<nav>
+<a href="#">🏠 Главная</a>
+<a href="stories.html">📖 Истории</a>
+<a href="character.html">🐺 Персонажи</a>
+<a href="#map">🗺️ Карта мира</a>
+<a href="#lore">📚 Лор</a>
+<a href="gallery.html">🖼️ Галерея</a>
+</nav>
+<div class="notice">
+🚧 Сайт находится в разработке.<br>
+Новые персонажи, истории и обновления будут появляться со временем!
+</div>
+<section id="map">
+    <h2>🗺️ Карта мира Глабауска</h2>
+
+    <img src="images/map.jpeg" alt="Карта мира" class="world-map">
+</section>
+    <section id="othermap">
+    <h2>🌌 Другая сторона мира</h2>
+
+    <img src="images/othermap.jpeg" alt="Другая сторона мира" class="world-map">
+</section>
+</section>
+<div style="margin:40px;">
+    <a href="#" class="back-button">🏠 Вернуться в главное меню</a>
+</div>
+<section id="lore">
+
+<h2>📚 Лор Глабауска</h2>
+
+<h3>Добро пожаловать на планету Глабауск!</h3>
+
+<p>
+Здесь существует множество стран, царств, народов и удивительных существ.
+Сейчас мы познакомимся с самыми важными из них.
+</p>
+
+<h3>🏰 Какие царства есть на Глабауске?</h3>
+
+<p>
+Царств очень много, но сейчас речь пойдёт о самых могущественных.
+</p>
+
+<h4>☁️ Рай</h4>
+<p>
+Самое сильное царство. Здесь живут только ангелы, которые всегда стремятся творить добро.
+</p>
+
+<h4>🌙 Лунное царство</h4>
+<p>
+Очень почитаемое царство, тесно связанное с Раем.
+</p>
+
+<h4>🌌 Царство Кошмаров</h4>
+<p>
+Когда-то принадлежало Аду, но позже стало независимым. Здесь легко потерять рассудок, ведь само место наполнено древними кошмарами.
+</p>
+
+<h4>🌲 Эхария</h4>
+<p>
+Самое мирное царство. Именно здесь находится знаменитый Лес Эха.
+</p>
+
+<h4>🌑 Теневое царство</h4>
+<p>
+Дом теней. Несмотря на мрачную атмосферу, его жители добрые и часто помогают другим существам.
+</p>
+
+<h4>🌊 Подводное царство</h4>
+<p>
+Одно из самых красивых мест Глабауска. Чтобы попасть сюда, нужны жабры или магия воды.
+</p>
+
+<h4>🔥 Ад</h4>
+<p>
+Последнее великое царство. Здесь живут демоны и множество древних существ.
+</p>
+
+<h3>✨ Магия</h3>
+
+<p>
+На Глабауске существует огромное количество видов магии:
+</p>
+
+<ul>
+<li>🌟 Магия Добра</li>
+<li>🌑 Магия Зла</li>
+<li>🌙 Лунная магия</li>
+<li>🌫 Теневая магия</li>
+<li>🌱 Магия Земли</li>
+<li>🌊 Магия Воды</li>
+<li>🔥 Магия Огня</li>
+<li>🌪 Магия Воздуха</li>
+</ul>
+
+<p>
+Также существуют древние виды магии, которые уже исчезли.
+</p>
+
+<h3>💰 Валюты</h3>
+
+<h4>Неоны</h4>
+<p>Используются в городах Эхарии.</p>
+
+<img src="images/neon.jpeg" class="money">
+
+<h4>Обсидианы</h4>
+<p>Используются в Теневом царстве и Аду.</p>
+
+<img src="images/obsidian.jpeg" class="money">
+
+<h4>Люмены и Искры</h4>
+<p>Основная валюта Рая.</p>
+
+<img src="images/lumen.jpeg" class="money">
+
+<h4>Осколки</h4>
+<p>Валюта Царства Кошмаров.</p>
+
+<img src="images/oskolok.jpeg" class="money">
+
+<h3>🗣 Языки</h3>
+
+<p>
+На планете существует три основных языка.
+</p>
+
+<ul>
+<li><b>Основной язык</b> — на нём разговаривает большинство существ.</li>
+
+<li><b>Язык четвероногих</b> — используется существами, живущими в лесах, горах и других природных местах.</li>
+
+<li><b>Язык демонов</b> — особый язык, которым пользуются демоны. Некоторые из них не имеют рта или даже лица, поэтому общаются с помощью магии и древних символов.</li>
+</ul>
+<div style="text-align:center; margin-top:40px;">
+    <a href="index.html" class="back-button">🏠 Вернуться в главное меню</a>
+</div>
+
+</section>
+</body>
+</html>
